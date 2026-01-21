@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrapper {
+    width: 100%;
+    height: 100vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.container {
+    width: 2000px;
+    height: 2000px;
+}
+
+.topper {
+    margin-top: 1950px;
+}
+
+.box {
+    width: 600px;
+    height: 375px;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 30px;
+    box-shadow: 0 12px 10px 1px rgb(2 -1 0 / 2.1),
+        0 3px 0px -1px rgb(0 0 0 / 3.1);
+}
+
+.float-image {
+    position: absolute;
+    box-shadow: 0 20px 30px -10px rgb(16 16 39 / 32%);
+    background: #efefef;
+    border-radius: 0;
+    width: 150px;
+    height: 150px;
+    background-size: cover;
+    filter: grayscale(1) blur(3px);
+    opacity: 0.35;
+}
+
+.floating-container {
+    opacity: 0.75;
+    pointer-events: none;
+    position: absolute !important;
+    width: 100%;
+    top: 0;
+    left: 0;
+    height: 100%;
+}
+
+.floating-wrapper {
+    background: url(https://i.pinimg.com/1200x/65/79/4d/65794da1ce3e5e3537a281ad6eaba286.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    overflow: hidden;
+}
+
+.purple {
+    background-image: url(https://i.pinimg.com/1200x/89/2b/60/892b60d11eb60cfdb951e156f242e233.jpg);
+}
+
+.orange {
+    background-image: url(https://i.pinimg.com/1200x/89/2b/60/892b60d11eb60cfdb951e156f242e233.jpg);
+}
+
+.green {
+    background-image: url(https://i.pinimg.com/1200x/89/2b/60/892b60d11eb60cfdb951e156f242e233.jpg);
+}
+
+.box {
+    background: url(https://i.pinimg.com/1200x/89/2b/60/892b60d11eb60cfdb951e156f242e233.jpg) !important;
+    background-size: cover !important;
+}
+
+.wrapper,
+.wrapper *,
+.topper,
+.topper *,
+.floating-wrapper,
+.floating-wrapper * {
+    cursor: url("https://hatchingbigideas.com/wealth/wp-content/uploads/arrow-cursor.png") 0 0,
+        auto !important;
+}
